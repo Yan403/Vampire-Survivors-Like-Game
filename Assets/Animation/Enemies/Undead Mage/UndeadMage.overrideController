@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UndeadMage
+  m_Controller: {fileID: 9100000, guid: 4b4f8320868e74546bd67916f466f4f7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 8a4aa6da5036e7b4b8ed9efb37e34107, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2ea6a9509be20224ab29f46f49ae0635, type: 2}

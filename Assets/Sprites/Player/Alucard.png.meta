@@ -1,0 +1,941 @@
+fileFormatVersion: 2
+guid: 177485b43fc3b2b45817c765cc6fbf9c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2174336942860129584
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_0
+  - first:
+      213: -1731529317188819840
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_1
+  - first:
+      213: -1454994274701560680
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_2
+  - first:
+      213: 7953605391593428766
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_3
+  - first:
+      213: -3942049656172285875
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_4
+  - first:
+      213: 4607929600894125996
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_5
+  - first:
+      213: -4568567815203784886
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_6
+  - first:
+      213: 8397241457918543293
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_7
+  - first:
+      213: -1990132822798672915
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_8
+  - first:
+      213: -7606987201353464395
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_9
+  - first:
+      213: 6361341306193286831
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_10
+  - first:
+      213: -5349081721599132055
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_11
+  - first:
+      213: -3724781228764077347
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_12
+  - first:
+      213: -8006337381876222543
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_13
+  - first:
+      213: -4196534970135963694
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_14
+  - first:
+      213: -8365379494980196949
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_15
+  - first:
+      213: -5701908252817246262
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_16
+  - first:
+      213: 5546194919751855194
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_17
+  - first:
+      213: -6204801341754502579
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_18
+  - first:
+      213: 9209338413719204553
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_19
+  - first:
+      213: -2909699614773875187
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_20
+  - first:
+      213: 7538081738130956461
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_21
+  - first:
+      213: -7673089234316106619
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_22
+  - first:
+      213: 5170308281209572721
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_23
+  - first:
+      213: -3924395077333675455
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_24
+  - first:
+      213: -965123188173961711
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_25
+  - first:
+      213: 4877370609339277740
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_26
+  - first:
+      213: 4663608008878752856
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_27
+  - first:
+      213: -871055680726128802
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Alucard_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 13
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 478
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c7e82fe182fc7449b566fbd1f5f4a0
+      internalID: 1163487641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 389
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fd9cde65015d3e48a2cb2a34c4af3c9
+      internalID: -481755775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_2
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 390
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e73f1e5b101764409fe9006691d7300
+      internalID: 1654475117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 390
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6cad7c1f5adf944d9fce6cee1ac393a
+      internalID: 1480512298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_4
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 390
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1683372625a66f54ba2a1b564602780a
+      internalID: 970936412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_5
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 389
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ebef0b1f540a64e820b0afacfe7687
+      internalID: -1678011471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 299
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8835261deeb4a34eab4aa70c972c3c9
+      internalID: -856501269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 300
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a54c82d8bc3f41642850539cb8b5a8a8
+      internalID: 1444398032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_8
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 300
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea08a332284985c4e9793979167f4e9f
+      internalID: -159771277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_9
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 299
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c28e3a17cf85420419892dd627fb4ad5
+      internalID: 538497519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_10
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 299
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2754b8f77a2573c47b8106bff5018f8b
+      internalID: 107134713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_11
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 300
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e912bc23980128a49a6ba3dafd8c75a5
+      internalID: -538572355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_12
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 300
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9c9c165704b294daf608221faf9db5
+      internalID: 794410429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_13
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 299
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed060306bc9b57b48a22bf3ce67ed360
+      internalID: 1962436067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_14
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 203
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6012b492b17ffcd42a22a8f8f14792e6
+      internalID: -657160120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_15
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 203
+        width: 61
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75c7db8be2488543b0485adddefd616
+      internalID: -648568618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_16
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 209
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76b29686ce52104cad0b0a675daf233
+      internalID: 2080380260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_17
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 52
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660f6b94d8ba65545a9a19a3ae5bccf3
+      internalID: -1833071088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_18
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 207
+        width: 51
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63dd08bd43ff2bf41b010d454b681434
+      internalID: -1238783965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_19
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 209
+        width: 44
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72b6f244826dd0d4b919f6d3c9905f9c
+      internalID: 567535008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_20
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 112
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95eea49107b80ba459d1c534e2ad25e0
+      internalID: -819340102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_21
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 112
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc78d319b592c5145a55a34a6d5abc2c
+      internalID: -376527179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 112
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19876900ca814740b67a2ae5947116b
+      internalID: 258467207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_23
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 112
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32609f344eda9084b985eca3048caeca
+      internalID: -1052537876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_24
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 112
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbd66c9d674967469890e6ce6eb4a82
+      internalID: 982249938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_25
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 112
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6830e90619d681438285f2df4e2be66
+      internalID: -1386114060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 21
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd852e453f5c80046a6411a899c3bd46
+      internalID: -569111157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_27
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 21
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46142a8355b9aee468ed4cb2f1dff638
+      internalID: -2725808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vampire Survivors Reference_28
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 21
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce5abc3cce3280488c91ffc8b083260
+      internalID: 297656870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09f381740ea8b4b4ba98f52c2151d21a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Vampire Survivors Reference_0: 1163487641
+      Vampire Survivors Reference_1: -481755775
+      Vampire Survivors Reference_10: 107134713
+      Vampire Survivors Reference_11: -538572355
+      Vampire Survivors Reference_12: 794410429
+      Vampire Survivors Reference_13: 1962436067
+      Vampire Survivors Reference_14: -657160120
+      Vampire Survivors Reference_15: -648568618
+      Vampire Survivors Reference_16: 2080380260
+      Vampire Survivors Reference_17: -1833071088
+      Vampire Survivors Reference_18: -1238783965
+      Vampire Survivors Reference_19: 567535008
+      Vampire Survivors Reference_2: 1654475117
+      Vampire Survivors Reference_20: -819340102
+      Vampire Survivors Reference_21: -376527179
+      Vampire Survivors Reference_22: 258467207
+      Vampire Survivors Reference_23: -1052537876
+      Vampire Survivors Reference_24: 982249938
+      Vampire Survivors Reference_25: -1386114060
+      Vampire Survivors Reference_26: -569111157
+      Vampire Survivors Reference_27: -2725808
+      Vampire Survivors Reference_28: 297656870
+      Vampire Survivors Reference_3: 1480512298
+      Vampire Survivors Reference_4: 970936412
+      Vampire Survivors Reference_5: -1678011471
+      Vampire Survivors Reference_6: -856501269
+      Vampire Survivors Reference_7: 1444398032
+      Vampire Survivors Reference_8: -159771277
+      Vampire Survivors Reference_9: 538497519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1164 @@
+fileFormatVersion: 2
+guid: 92756e0165f31ce44af3adab5835ede1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8229075624904178801
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_0
+  - first:
+      213: -9062941737418712892
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_1
+  - first:
+      213: -1163569778735045936
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_2
+  - first:
+      213: 2557834655209784126
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_3
+  - first:
+      213: -4105233976526975350
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_4
+  - first:
+      213: 7822515795065041421
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_5
+  - first:
+      213: -6395056463501750900
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_6
+  - first:
+      213: 2329737153427266532
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_7
+  - first:
+      213: 7037391593903142682
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_8
+  - first:
+      213: -2259262669985393996
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_9
+  - first:
+      213: 7988068317721216041
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_10
+  - first:
+      213: 615798323154859508
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_11
+  - first:
+      213: 3944128912240253241
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_12
+  - first:
+      213: -5340808041008662926
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_13
+  - first:
+      213: -12432108909936747
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_14
+  - first:
+      213: 4565063142015941599
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_15
+  - first:
+      213: 5524494654542513135
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_16
+  - first:
+      213: -820705599802310176
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_17
+  - first:
+      213: 3279120865847059666
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_18
+  - first:
+      213: 540868991714189443
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_19
+  - first:
+      213: -5951027971300520700
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_20
+  - first:
+      213: -6274230259796981991
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_21
+  - first:
+      213: -339848919936872794
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_22
+  - first:
+      213: -2381629392503006781
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_23
+  - first:
+      213: 1373657688597786558
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_24
+  - first:
+      213: 5627442003399236290
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_25
+  - first:
+      213: 7514790008446413093
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_26
+  - first:
+      213: -2814797660191633557
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_27
+  - first:
+      213: -2757052313970012479
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_28
+  - first:
+      213: -3231836770570986189
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_29
+  - first:
+      213: -575838331997783692
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_30
+  - first:
+      213: 4693402969993940711
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_31
+  - first:
+      213: 1863343488284582553
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_32
+  - first:
+      213: -5133522263944498306
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_33
+  - first:
+      213: -25600992579525326
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_34
+  - first:
+      213: -4867404152348436555
+    second: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+      - Richter Belmont_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 13
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 317
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c3d3c6eac833270800000000000000
+      internalID: 8229075624904178801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 317
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c89811e186f93280800000000000000
+      internalID: -9062941737418712892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_2
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 317
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d22e1b737b2adfe0800000000000000
+      internalID: -1163569778735045936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_3
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 317
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3386f121114f7320800000000000000
+      internalID: 2557834655209784126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_4
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 317
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ece35e2774707c0800000000000000
+      internalID: -4105233976526975350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_5
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 317
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02fbbe8ba82f8c60800000000000000
+      internalID: 7822515795065041421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_6
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 286
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d896667023047a0800000000000000
+      internalID: -6395056463501750900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_7
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 264
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebdf0af893e45020800000000000000
+      internalID: 2329737153427266532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_8
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 264
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17bae37e56d9a160800000000000000
+      internalID: 7037391593903142682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 208
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2583d529c75a0e0800000000000000
+      internalID: -2259262669985393996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_10
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 209
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9244357ffc15bde60800000000000000
+      internalID: 7988068317721216041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f53de0ff41cb8800800000000000000
+      internalID: 615798323154859508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_12
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 208
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9399d6a495c5cb630800000000000000
+      internalID: 3944128912240253241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 174
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276f02e2263a1e5b0800000000000000
+      internalID: -5340808041008662926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_14
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 174
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f3d941015d3dff0800000000000000
+      internalID: -12432108909936747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_15
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 174
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbb61dadbc5a5f30800000000000000
+      internalID: 4565063142015941599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_16
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 174
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe30d874e92faac40800000000000000
+      internalID: 5524494654542513135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_17
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 171
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e10c92fa944c94f0800000000000000
+      internalID: -820705599802310176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_18
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 118
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4a260dd07c18d20800000000000000
+      internalID: 3279120865847059666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_19
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 118
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380e5297b7d818700800000000000000
+      internalID: 540868991714189443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_20
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 117
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d083a0793b96da0800000000000000
+      internalID: -5951027971300520700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_21
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 117
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9174bcd22d47de8a0800000000000000
+      internalID: -6274230259796981991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_22
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 118
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aeccd9353d984bf0800000000000000
+      internalID: -339848919936872794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_23
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 118
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c99a399fa0c2fed0800000000000000
+      internalID: -2381629392503006781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_24
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 117
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfeadbc366301310800000000000000
+      internalID: 1373657688597786558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_25
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 117
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca59b6cfa0b81e40800000000000000
+      internalID: 5627442003399236290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_26
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 83
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5296a1792b5e94860800000000000000
+      internalID: 7514790008446413093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_27
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 83
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f4da50174dfe8d0800000000000000
+      internalID: -2814797660191633557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_28
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 83
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce06a6278bfcb9d0800000000000000
+      internalID: -2757052313970012479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_29
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 83
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d121684953623d0800000000000000
+      internalID: -3231836770570986189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_30
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 27
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479f73586163208f0800000000000000
+      internalID: -575838331997783692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_31
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 27
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee804e6221522140800000000000000
+      internalID: 4693402969993940711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_32
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 20
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9926db9b70debd910800000000000000
+      internalID: 1863343488284582553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_33
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 27
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73770313b012c8b0800000000000000
+      internalID: -5133522263944498306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_34
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 29
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235666b680c05aff0800000000000000
+      internalID: -25600992579525326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania
+        - Richter Belmont_35
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 28
+        width: 62
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7920946b1837cb0800000000000000
+      internalID: -4867404152348436555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_0: 8229075624904178801
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_1: -9062941737418712892
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_10: 7988068317721216041
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_11: 615798323154859508
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_12: 3944128912240253241
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_13: -5340808041008662926
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_14: -12432108909936747
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_15: 4565063142015941599
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_16: 5524494654542513135
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_17: -820705599802310176
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_18: 3279120865847059666
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_19: 540868991714189443
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_2: -1163569778735045936
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_20: -5951027971300520700
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_21: -6274230259796981991
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_22: -339848919936872794
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_23: -2381629392503006781
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_24: 1373657688597786558
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_25: 5627442003399236290
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_26: 7514790008446413093
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_27: -2814797660191633557
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_28: -2757052313970012479
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_29: -3231836770570986189
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_3: 2557834655209784126
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_30: -575838331997783692
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_31: 4693402969993940711
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_32: 1863343488284582553
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_33: -5133522263944498306
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_34: -25600992579525326
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_35: -4867404152348436555
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_4: -4105233976526975350
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_5: 7822515795065041421
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_6: -6395056463501750900
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_7: 2329737153427266532
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_8: 7037391593903142682
+      PC _ Computer - Vampire Survivors - Playable Characters - Ode to Castlevania - Richter Belmont_9: -2259262669985393996
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 962b5394c31f4d043bc170b23851b189, type: 3}
+  m_Name: Whip
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  Icon: {fileID: -1772309463, guid: ed8e36e4846271846afd93fad4aae9fa, type: 3}
+  MaxLevel: 2
+  EvolutionData: []
+  Behaviour: WhipWeapon
+  BaseStats:
+    Name: Whip
+    Description: Attacks Horizontally, passes through enemies.
+    ProjectilePrefab: {fileID: 1723658301734383882, guid: b893c5744fed7774689345ee89cbef4c, type: 3}
+    AuraPrefab: {fileID: 0}
+    HitEffect: {fileID: 0}
+    ProcEffect: {fileID: 0}
+    SpawnVariance:
+      serializedVersion: 2
+      x: 1.1
+      y: 0
+      width: 0
+      height: 0
+    Lifespan: 0.5
+    Damage: 10
+    DamageVariance: 2
+    Area: 1
+    Speed: 0
+    Cooldown: 1.35
+    ProjectileInterval: 0.1
+    Knockback: 1
+    Number: 1
+    Piercing: 99
+    MaxInstances: 99
+    appliedBuffs: []
+  LinearGrowth:
+  - Name: Level 2
+    Description: Fires 1 more projectile
+    ProjectilePrefab: {fileID: 0}
+    AuraPrefab: {fileID: 0}
+    HitEffect: {fileID: 0}
+    ProcEffect: {fileID: 0}
+    SpawnVariance:
+      serializedVersion: 2
+      x: 1.1
+      y: 0
+      width: 0
+      height: 0
+    Lifespan: 0
+    Damage: 0
+    DamageVariance: 0
+    Area: 0
+    Speed: 0
+    Cooldown: 0
+    ProjectileInterval: 0
+    Knockback: 0
+    Number: 0
+    Piercing: 0
+    MaxInstances: 0
+    appliedBuffs: []
+  RandomGrowth: []

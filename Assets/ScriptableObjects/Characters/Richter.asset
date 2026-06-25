@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c97a92c63fa9734d98339c95c612ab0, type: 3}
+  m_Name: Richter
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  Icon: {fileID: -2259262669985393996, guid: 92756e0165f31ce44af3adab5835ede1, type: 3}
+  Controller: {fileID: 22100000, guid: dc0919e7d5ec8a44f85457fc11874b79, type: 2}
+  Name: Richter
+  fullName: Richter Belmont
+  characterDescription: Starts with Garlic Aura
+  StartingWeapon: {fileID: 11400000, guid: 92da1fd7d38d8b84ab5902c3a8f76905, type: 2}
+  stats:
+    MaxHealth: 100
+    Recovery: 0
+    Armor: 0
+    MoveSpeed: 1
+    Might: 1
+    Area: 1
+    Speed: 1
+    Duration: 1
+    Amount: 0
+    Cooldown: 1
+    Luck: 1
+    Growth: 1
+    Greed: 1
+    Curse: 1
+    Magnet: 1.8
+    Revival: 0

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 962b5394c31f4d043bc170b23851b189, type: 3}
+  m_Name: Axe
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  Icon: {fileID: 197258456, guid: ed8e36e4846271846afd93fad4aae9fa, type: 3}
+  MaxLevel: 2
+  EvolutionData: []
+  Behaviour: AxeWeapon
+  BaseStats:
+    Name: Axe
+    Description: Deals a lot of damage
+    ProjectilePrefab: {fileID: 3928101021458049857, guid: febd1cd8718b70c449c2de2040816f27, type: 3}
+    AuraPrefab: {fileID: 0}
+    HitEffect: {fileID: 0}
+    ProcEffect: {fileID: 0}
+    SpawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    Lifespan: 2
+    Damage: 20
+    DamageVariance: 2
+    Area: 1
+    Speed: 8
+    Cooldown: 4
+    ProjectileInterval: 0.2
+    Knockback: 1
+    Number: 1
+    Piercing: 3
+    MaxInstances: 70
+    appliedBuffs: []
+  LinearGrowth:
+  - Name: Level 2
+    Description: Deals more damage
+    ProjectilePrefab: {fileID: 0}
+    AuraPrefab: {fileID: 0}
+    HitEffect: {fileID: 0}
+    ProcEffect: {fileID: 0}
+    SpawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    Lifespan: 0
+    Damage: 0
+    DamageVariance: 0
+    Area: 0
+    Speed: 0
+    Cooldown: 0
+    ProjectileInterval: 0
+    Knockback: 0
+    Number: 0
+    Piercing: 0
+    MaxInstances: 0
+    appliedBuffs: []
+  RandomGrowth: []

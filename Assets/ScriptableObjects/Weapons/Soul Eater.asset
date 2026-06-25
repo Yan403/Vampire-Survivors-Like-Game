@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 962b5394c31f4d043bc170b23851b189, type: 3}
+  m_Name: Soul Eater
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  Icon: {fileID: 591758742, guid: ed8e36e4846271846afd93fad4aae9fa, type: 3}
+  MaxLevel: 1
+  EvolutionData: []
+  Behaviour: AuraWeapon
+  BaseStats:
+    Name: Soul Eater
+    Description: Garlic on steroids
+    ProjectilePrefab: {fileID: 0}
+    AuraPrefab: {fileID: 4876571875873641021, guid: 5bd68f20252da7a4e8ed685a30f60aed, type: 3}
+    HitEffect: {fileID: 0}
+    ProcEffect: {fileID: 0}
+    SpawnVariance:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    Lifespan: 0
+    Damage: 20
+    DamageVariance: 5
+    Area: 10
+    Speed: 0
+    Cooldown: 1
+    ProjectileInterval: 0
+    Knockback: 0
+    Number: 0
+    Piercing: 0
+    MaxInstances: 0
+    appliedBuffs: []
+  LinearGrowth: []
+  RandomGrowth: []

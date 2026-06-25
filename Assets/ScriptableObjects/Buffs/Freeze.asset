@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 333fa203ba1b34848994f79fe2dd7dc9, type: 3}
+  m_Name: Freeze
+  m_EditorClassIdentifier: Assembly-CSharp::BuffData
+  name: Freeze
+  icon: {fileID: -3573998962575787401, guid: 07b4892d4217da24490b963bf8249132, type: 3}
+  type: 0
+  playerModifier:
+    MaxHealth: 1
+    Recovery: 1
+    Armor: 1
+    MoveSpeed: 0
+    Might: 0
+    Area: 1
+    Speed: 1
+    Duration: 1
+    Amount: 1
+    Cooldown: 1
+    Luck: 1
+    Growth: 1
+    Greed: 1
+    Curse: 1
+    Magnet: 1
+    Revival: 1
+  enemyModifier:
+    maxHealth: 1
+    moveSpeed: 0
+    damage: 0
+    knockbackMultiplier: 1
+    resistances:
+      freeze: 1
+      kill: 1
+      debuff: 1
+    curseBoosts: 0
+    levelBoosts: 0
+  variations:
+  - name: Clock Lancet 1
+    effect: {fileID: 0}
+    tint: {r: 0, g: 0.15577292, b: 1, a: 1}
+    animationSpeed: 0
+    duration: 2
+    damagePerSecond: 0
+    healPerSecond: 0
+    tickInterval: 0.25
+    stackType: 0
+    modifierType: 1
